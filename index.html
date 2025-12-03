@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AEÎ „Finanțe Mihăileni”</title>
+  <style>
+    body {margin:0;font-family:Arial, sans-serif;background:#f4f5f7;color:#222;line-height:1.6}
+    header {position:sticky;top:0;z-index:10;background:#0a6640;color:white;padding:20px 0;box-shadow:0 2px 6px rgba(0,0,0,0.2)}
+    .container {max-width:1100px;margin:0 auto;padding:0 16px}
+    h1 {margin:0;font-size:28px;font-weight:700}
+
+    /* NAV */
+    nav ul {list-style:none;margin:0;padding:0;display:flex;gap:20px;flex-wrap:wrap}
+    nav a {color:white;text-decoration:none;font-weight:bold;padding:10px;border-radius:6px}
+    nav a:hover {background:rgba(255,255,255,0.15)}
+
+    /* DROPDOWN */
+    nav li {position:relative}
+    nav li ul {display:none;position:absolute;top:40px;left:0;background:#0a6640;padding:10px 0;min-width:200px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.3)}
+    nav li:hover ul {display:block}
+    nav li ul a {padding:10px 16px;display:block}
+
+    /* HERO */
+    .hero {background:#0a6640;color:white;padding:60px 20px;text-align:center;margin-bottom:20px}
+    .hero h2 {font-size:36px;margin:0 0 10px}
+    .hero p {font-size:18px;max-width:700px;margin:0 auto}
+
+    /* SECTIONS */
+    .section {background:white;padding:24px;margin:20px 0;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,0.06)}
+    h2 {margin-top:0;font-size:26px;color:#0a6640}
+
+    /* CARDS */
+    .card-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+    .card {background:white;padding:20px;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.08);transition:0.2s}
+    .card:hover {transform:translateY(-4px);box-shadow:0 4px 14px rgba(0,0,0,0.15)}
+
+    footer {background:#e5e5e5;text-align:center;padding:16px;margin-top:40px;color:#555}
+
+    /* RESPONSIVE */
+    @media(max-width:600px){nav ul{flex-direction:column;gap:10px}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>AEÎ „Finanțe Mihăileni”</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#despre">Despre</a></li>
+        <li><a href="#acte">Acte</a>
+          <ul>
+            <li><a href="#statut">Statut</a></li>
+            <li><a href="#regulament">Regulament intern</a></li>
+            <li><a href="#contracte">Contracte și formulare</a></li>
+          </ul>
+        </li>
+        <li><a href="#documente">Documente</a>
+          <ul>
+            <li><a href="#hotarari">Hotărâri Consiliu</a></li>
+            <li><a href="#procese-verbal">Procese-verbale AG</a></li>
+          </ul>
+        </li>
+        <li><a href="#rapoarte">Rapoarte</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <h2>Transparență • Încredere • Comunitate</h2>
+  <p>Asociația de Economii și Împrumut „Finanțe Mihăileni” oferă servicii financiare responsabile membrilor comunității, într-un cadru transparent și sigur.</p>
+</section>
+
+<main class="container">
+
+  <section id="despre" class="section">
+    <h2>Despre Asociație</h2>
+    <p>Aici veți plasa descrierea organizației: scopul, misiunea, valorile, domeniul de activitate, principiile de funcționare și cine poate deveni membru.</p>
+    <div class="card-grid">
+      <div class="card"><strong>Misiune:</strong><br>Susținerea financiară a membrilor comunității.</div>
+      <div class="card"><strong>Viziune:</strong><br>O comunitate prosperă și unită.</div>
+      <div class="card"><strong>Valori:</strong><br>Transparență, responsabilitate, integritate.</div>
+    </div>
+  </section>
+
+  <section id="statut" class="section">
+    <h2>Statut AEÎ</h2>
+    <p>Aici veți introduce statutul oficial al asociației.</p>
+  </section>
+
+  <section id="regulament" class="section">
+    <h2>Regulament intern</h2>
+    <p>Conține proceduri, regulile de creditare, obligațiile membrilor și alte prevederi interne.</p>
+  </section>
+
+  <section id="contracte" class="section">
+    <h2>Contracte și formulare</h2>
+    <p>Lista documentelor pentru membri: cereri, fișe, formulare, contracte etc.</p>
+  </section>
+
+  <section id="hotarari" class="section">
+    <h2>Hotărâri Consiliu</h2>
+    <p>Aici veți încărca hotărârile aprobate oficial.</p>
+  </section>
+
+  <section id="procese-verbal" class="section">
+    <h2>Procese-verbale ale Adunărilor Generale</h2>
+    <p>Aici vor fi plasate procese-verbale semnate.</p>
+  </section>
+
+  <section id="documente" class="section">
+    <h2>Documente publice</h2>
+    <p>Rapoarte oficiale, informații și documente puse la dispoziția membrilor.</p>
+  </section>
+
+  <section id="rapoarte" class="section">
+    <h2>Rapoarte financiare</h2>
+    <p>Rapoarte anuale, trimestriale, bilanțuri, note explicative și situații financiare.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Aici veți plasa: adresa, telefonul, emailul, programul de lucru.</p>
+  </section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> AEÎ „Finanțe Mihăileni”
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
